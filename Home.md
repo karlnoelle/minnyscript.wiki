@@ -1,1 +1,1 @@
-Welcome to the minnyscript wiki!
+Welcome to the MinnyScript wiki!
