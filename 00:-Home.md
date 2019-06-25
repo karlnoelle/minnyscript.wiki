@@ -10,3 +10,9 @@ We think iteration is one of the best ways to learn and grow in any field, espec
 
 ### Real-world skills
 The things taught and covered at minnyScript aren't some vague, edge-case technologies that only serve a small percentage of projects. Technologies like Javascript, Node, Express and others are widely-utilized by the world's largest software companies. That means jobs! We would love nothing more than to equip you with the skills and talent required to land your next dream job in software.
+
+When we meet: approximately every other Tuesday night
+
+Where we meet: ¿?
+
+What to expect: ¿?
