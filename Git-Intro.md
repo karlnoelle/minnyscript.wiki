@@ -6,6 +6,10 @@ Once Git is installed on your computer, there are a number of ways to work with 
 
 While a GUI may be helpful for large projects, the terminal can be just as useful for small chunks of code within a smaller team.
 
+## Setting up a new project
+1. A new project is typically _cloned_ by typing `git clone [git repo url]` into the terminal.
+2. Navigate to your folder of choice using `cd [folderName]` and `ls` to see where you are in relation to the terminal.
+
 ## Typical Git Workflow
 1. After you've made your changes (such as [write code, change files, delete some things]), it's now time to add the files to your "staging area" (the staging area is the group of files you're preparing to commit.)
 `git add .` adds all changed and deleted files to the staging area
