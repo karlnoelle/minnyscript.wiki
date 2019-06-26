@@ -1,5 +1,5 @@
 ## Welcome!
-minnyScript is a local developer community born out of [Substance](http://substancechurch.com). We're a group of people that love writing code, are interested in computer science and programming, or just want to bask in a highly technical and nerdy environment :)
+MinnyScript is a local developer community born out of [Substance](http://substancechurch.com). We're a group of people that love writing code, are interested in computer science and programming, or just want to bask in a highly technical and nerdy environment :)
 
 When we meet: every other Tuesday night (unless otherwise noted)
 
