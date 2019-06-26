@@ -1,0 +1,19 @@
+Git is version control software for, you guessed it, software projects. It allows teams to all contribute code to the same codebase (repository) in an organized manner.
+
+Once Git is installed on your computer, there are a number of ways to work with it:
+• the terminal or command line
+• a GUI (graphical user interface) aka a piece of 3rd party software
+
+While a GUI may be helpful for large projects, the terminal can be just as useful for small chunks of code within a smaller team.
+
+## Typical Git Workflow
+1. After you've made your changes (such as [write code, change files, delete some things]), it's now time to add the files to your "staging area" (the staging area is the group of files you're preparing to commit.)
+`git add .` adds all changed and deleted files to the staging area
+2. Once staged, it's time to commit the files to be changed. This finalizes the change on your local computer.
+`git commit -m "changed lots of stuff, deleted other stuff"` the `-m` with a message in quotes is how you append a commit message to the commit. Use commit messages to describe what changes you made so others can be informed.
+3. You can create as many commits as you'd like on your computer, but no one will see them until you push your changes.
+`git push` will take all of your commits and _push_ them to the remote repository (the place the codebase lives online, generally Github or some other git-supported repository website.)
+4. Now pretend you're the other person waiting to receive the new code changes.
+`git pull` will _pull_ down changes from the remote repository and update your local codebase with the new changes.
+
+Use `git status` to view the status of your working tree (the changes you've made but not staged or committed.)
