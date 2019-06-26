@@ -1,9 +1,9 @@
 ## Welcome!
 MinnyScript is a local developer community born out of [Substance](http://substancechurch.com). We're a group of people that love writing code, are interested in computer science and programming, or just want to bask in a highly technical and nerdy environment :)
 
-When we meet: every other Tuesday night (unless otherwise noted)
+When we meet: every other Tuesday night (unless otherwise noted); 7-9pm
 
-Where we meet: Karl's house in North Minneapolis, Willard-Hay neighborhood
+Where we meet: Minneapolis (unless otherwise noted)
 
 What to expect: people from all different backgrounds, some brand-new to coding, and some that write code at huge companies. While each night is different, we typically spend time writing code and explaining what a certain feature requires.
 
