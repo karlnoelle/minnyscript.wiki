@@ -1,6 +1,6 @@
-## Recaps from our minnyScript meetups
+### Recaps from our minnyScript meetups
 
-# 6/18
+## 6/18
 • walked through dynamic routing in NextJS
 
-# 7/2
+## 7/2
