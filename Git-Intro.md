@@ -1,8 +1,8 @@
 Git is version control software for, you guessed it, software projects. It allows teams to all contribute code to the same codebase (repository) in an organized manner.
 
 Once Git is installed on your computer, there are a number of ways to work with it:
-• the terminal or command line
-• a GUI (graphical user interface) aka a piece of 3rd party software
+* the terminal or command line
+* a GUI (graphical user interface) aka a piece of 3rd party software
 
 While a GUI may be helpful for large projects, the terminal can be just as useful for small chunks of code within a smaller team.
 
