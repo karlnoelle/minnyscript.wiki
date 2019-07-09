@@ -7,8 +7,14 @@ Once Git is installed on your computer, there are a number of ways to work with 
 While a GUI may be helpful for large projects, the terminal can be just as useful for small chunks of code within a smaller team.
 
 ## Setting up a new project
-1. A new project is typically _cloned_ by typing `git clone <git repo url>` into the terminal.
-2. Navigate to your folder of choice using `cd <folderName>` and `ls` to see where you are in relation to the terminal.
+1. Open VS Code and access the Terminal by going to the menu and selecting **Terminal > New Terminal**
+2. A new project is typically _cloned_ by typing `git clone <git repo url>` into the terminal.
+3. Navigate to your folder of choice using `cd <folderName>` and `ls` to see where you are in relation to the terminal.
+4. Once in the folder location you want your project to live in, type `git clone https://github.com/karlnoelle/minnyscript.git` (or whatever repository URL you're working with)
+5. After the clone is complete, navigate into the folder with `cd <folder name>`
+6. A typical app these days has a file named **package.json** which lists out the app's dependencies. We need to install these to allow our app to run on our machines, what is referred to as "locally".
+7. Type `npm install` to install all dependencies listed in the package.json.
+8. Type `npm start` to start the project.
 
 ## Typical Git Workflow
 1. After you've made your changes (such as [write code, change files, delete some things]), it's now time to add the files to your "staging area" (the staging area is the group of files you're preparing to commit.)
