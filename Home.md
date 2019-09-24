@@ -8,7 +8,7 @@ Where we meet: Minneapolis (unless otherwise noted)
 What to expect: people from all different backgrounds, some brand-new to coding, and some that write code at huge companies. While each night is different, we typically spend time writing code and explaining what a certain feature requires.
 
 **Event Invites**
-We communicate new events through our [Slack Group](http://minnyscript.slack.com) and through [Substance's PCO app](https://substancechurch.churchcenter.com/groups/subgroups/minnyscript). Join either or both to get a notification.
+We communicate new events through our [Slack Group](http://minnyscript.slack.com) and through [Substance's PCO app](https://substancechurch.churchcenter.com/groups/subgroups/minnyscript). Join either or both to get a notification. Join our Slack group [with this link](https://join.slack.com/t/minnyscript/shared_invite/enQtNjQ1MzY0MDg4NTc4LWVkMzRkMGQ1YWJkZjJiMzE0MDc5NDM1Y2UyNWQwMWJhNzQxZjVkZGU3M2JkMjJiYTk5YmM4NWYzYzlkY2JiYTg).
 
 ## About minnyScript
 ### We love code
